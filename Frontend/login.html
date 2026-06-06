@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>DevPro WorkSpace</title>
+</head>
+<body>
+    <h1>DevPro WorkSpace</h1>
+    <p>Login to get started.</p>
+
+    <div class="form">
+        <div id="messageBox" class="message-box"></div>
+
+        <form id="loginForm" action="login.php" method="post">
+            <input type="email" name="userEmail" id="email" placeholder="example@example.com" required>
+            <input type="password" name="userPass" id="userPass" placeholder="your password" required>
+            <input type="submit" value="Login">
+            <input type="reset" value="Reset information">
+        </form>
+        <p style="margin-bottom: 0; margin-top: 20px; text-align: center;">
+            Don't have an account? <a href="register.html" style="color: #38bdf8;">Register here.</a>
+        </p>
+        <p style="margin-bottom: 0; margin-top: 10px; text-align: center;">
+            Forgot your password? <a href="forgotpassword.html" style="color: #38bdf8;">Reset it here.</a>
+        </p>
+    </div>
+
+    <script src="frontend.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Environment Variables
+.env
+Backend/.env
+
+# Composer Dependencies
+Backend/vendor/
+composer.lock
+
+# System and logs
+*.log
+.DS_Store
+Thumbs.db

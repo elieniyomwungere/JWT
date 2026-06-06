@@ -1,0 +1,168 @@
+/* Correction de l'importation de la police */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+:root {
+    --bg-primary: #0f172a;       /* Bleu nuit profond */
+    --bg-secondary: #1e293b;     /* Slate sombre */
+    --border-color: #334155;     /* Bordure Slate */
+    --text-primary: #f8fafc;     /* Texte clair */
+    --text-secondary: #94a3b8;   /* Texte secondaire */
+    --accent-blue: #38bdf8;      /* Cyan vibrant */
+    --accent-indigo: #818cf8;    /* Indigo */
+    --accent-hover: #7dd3fc;     /* Cyan clair */
+    --error-bg: #f8d7da;
+    --error-text: #721c24;
+    --error-border: #f5c6cb;
+    --success-bg: #d4edda;
+    --success-text: #155724;
+    --success-border: #c3e6cb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, var(--accent-blue), var(--accent-indigo));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+}
+
+/* Conteneur du formulaire */
+.form {
+    background-color: var(--bg-secondary);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid var(--border-color);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Stylisation des champs de saisie */
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 15px;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+}
+
+/* Boutons */
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background-color: var(--accent-blue);
+    color: var(--bg-primary);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--accent-hover);
+}
+
+input[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+input[type="reset"],
+input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+input[type="reset"]:hover,
+input[type="button"]:hover {
+    color: var(--text-primary);
+    background-color: var(--border-color);
+}
+
+/* Messages de notification */
+.message-box {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-style: oblique;
+    font-size: 0.9rem;
+    text-align: center;
+    display: none;
+    transition: all 0.3s ease;
+}
+
+.message-error {
+    background-color: var(--error-bg);
+    color: var(--error-text);
+    border: 1px solid var(--error-border);
+}
+
+.message-success {
+    background-color: var(--success-bg);
+    color: var(--success-text);
+    border: 1px solid var(--success-border);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .form {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+}
